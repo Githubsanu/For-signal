@@ -1,0 +1,7 @@
+{
+  "name": "Amore AI: Flirt & Learn",
+  "description": "An application for adults to practice flirting with a charming AI, receive tips on how to be more flirty, and engage in conversations in any language. Features multiple AI modes including low-latency chat, deep thinking analysis, and real-time voice conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
