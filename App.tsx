@@ -207,7 +207,7 @@ const App: React.FC = () => {
         {!isKeyReady && aistudioApiAvailable ? ( // Only show key selection if API is available and key isn't ready
           <div className="flex flex-col items-center justify-center h-full text-center p-4 bg-black/20 rounded-lg">
             <h2 className="text-2xl font-bold text-pink-400 mb-2">Welcome to Amore AI</h2>
-            <p className="text-gray-300 mb-4 max-w-md">To begin your romantic journey, please select a Google AI Studio API key. This is required to chat with Amora or Amore.</p>
+            <p className="text-gray-300 mb-4 max-w-md">To begin your romantic journey, please select your Google AI Studio API key. If you've already linked a key, it may need to be re-selected due to expiry or validation issues. This is required to chat with Amora or Amore.</p>
             <p className="text-xs text-gray-500 mb-6">For information about billing, please visit <a href="https://ai.google.dev/gemini-api/docs/billing" target="_blank" rel="noopener noreferrer" className="underline hover:text-pink-400">ai.google.dev/gemini-api/docs/billing</a>.</p>
             <button
               onClick={handleSelectKey}
